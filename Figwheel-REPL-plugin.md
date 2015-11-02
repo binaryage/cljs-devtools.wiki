@@ -1,8 +1,8 @@
 # REPL can echo results into devtools
 
-With [**cljs-devtools**](https://github.com/binaryage/cljs-devtools) installed, this allows you:
+With [**cljs-devtools**](https://github.com/binaryage/cljs-devtools) installed, this allows you to:
 
-  * to navigate native javascript values in devtools console 
+  * navigate native javascript values in devtools console 
   * drill down more complex cljs data structures interactively
 
 <img src="https://dl.dropboxusercontent.com/u/559047/repl-echoing-in-devtools-console.png">
