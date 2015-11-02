@@ -75,8 +75,8 @@ Here is an example implementation:
   * we are hijacking evaluation by specifying our own `eval-fn` which does the echoing
   * echoing is achieved by rewriting incoming javascript code snippets
     * code snippets are produced by REPL backends and may differ between nREPL implementations
-    * usually the expression is just wrapped in `pr-str` call so we unwrap it 
-    * here we provided unwrapping for Figwheel's implementation and IntelliJ's nREPL
+    * usually a raw expression is just wrapped in `pr-str` call => so we unwrap it 
+    * above we provided unwrapping for Figwheel's REPL and IntelliJ's nREPL (yours can differ slightly)
   * because `eval-fn` can be called by Figwheel in different situations than REPL evaluations, we have to implement a `repl-plugin` which marks situations when eval-fn is being called from `*inside-repl-plugin*`
 
 The above code is meant to be an example for you to implement your own version. It worked for me with Figwheel [0.5.0-SNAPSHOT](https://github.com/bhauman/lein-figwheel/releases/tag/0.5.0-SNAPSHOT), but I believe it should be compatible with official [0.4.1 release](https://clojars.org/lein-figwheel/versions/0.4.1) as well. It is likely that this code will break in future. I have existing maintained implementation in the [plastic project](https://github.com/darwin/plastic/blob/master/src/dev/plastic/dev/repl.cljs). Feel free to steal it.
