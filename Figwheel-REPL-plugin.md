@@ -76,6 +76,12 @@ Here is an example implementation:
     (fn [& args]
       (binding [*inside-repl-plugin* true]
         (apply standard-impl args)))))
+
+(defn start-figwheel []
+  (figwheel/start
+    {; your config goes here...
+     :eval-fn       echoing-eval
+     :merge-plugins {:repl-plugin repl-plugin}}))
 ```
 
 #### Implementation notes
