@@ -79,6 +79,6 @@ Here is an example implementation:
     * here we provided unwrapping for Figwheel's implementation and IntelliJ's nREPL
   * because `eval-fn` can be called by Figwheel in different situations than REPL evaluations, we have to implement a `repl-plugin` which marks situations when eval-fn is being called from `*inside-repl-plugin*`
 
-The above code is meant to be an example for you to implement your own version. It worked for me with Figwheel around [this commit](https://github.com/bhauman/lein-figwheel/commit/91c4d0d717f5685f0eb9dc91f68c0ef385b9369f), but I believe it should be compatible with official [0.3.3 release](https://github.com/bhauman/lein-figwheel/releases/tag/0.3.3) as well. It is likely that this code will break in future. I have existing maintained implementation in the [plastic project](https://github.com/darwin/plastic/blob/master/src/dev/plastic/dev/repl.cljs). Feel free to steal it.
+The above code is meant to be an example for you to implement your own version. It worked for me with Figwheel [0.5.0-SNAPSHOT](https://github.com/bhauman/lein-figwheel/releases/tag/0.5.0-SNAPSHOT), but I believe it should be compatible with official [0.3.3 release](https://github.com/bhauman/lein-figwheel/releases/tag/0.3.3) as well. It is likely that this code will break in future. I have existing maintained implementation in the [plastic project](https://github.com/darwin/plastic/blob/master/src/dev/plastic/dev/repl.cljs). Feel free to steal it.
 
 ## Happy REPLin'
