@@ -1,3 +1,5 @@
+# This method is obsolete, check out [Dirac DevTools](https://github.com/binaryage/dirac)
+
 # REPL can echo results into devtools
 
 With [**cljs-devtools**](https://github.com/binaryage/cljs-devtools) installed, this allows you to:
